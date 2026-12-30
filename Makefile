@@ -14,16 +14,14 @@ plugin:
 
 unit-tests:
 	@echo "[START] Running unit tests..."
-	@( \
-		python3 -m venv env/; \
-		source env/bin/activate; \
-		pip3 install --upgrade pip; \
-		pip install --no-cache-dir -r tests/python/requirements.txt; \
-		pip install --no-cache-dir -r code-env/python/spec/requirements.txt; \
-		export PYTHONPATH="$(PYTHONPATH):$(PWD)/python-lib"; \
-                pytest -o junit_family=xunit2 --junitxml=unit.xml tests/python/unit || true; \
-		deactivate; \
-	)
+	@python3 -m venv env/
+	@env/bin/python -m pip install --upgrade pip
+	@env/bin/python -m pip install --no-cache-dir \
+		-r tests/python/requirements.txt \
+		-r code-env/python/spec/requirements.txt
+	@PYTHONPATH="$(CURDIR)/python-lib:$(PYTHONPATH)" \
+		env/bin/python -m pytest -o junit_family=xunit2 \
+		--junitxml=unit.xml tests/python/unit
 	@echo "[SUCCESS] Running unit tests: Done!"
 
 integration-tests:
