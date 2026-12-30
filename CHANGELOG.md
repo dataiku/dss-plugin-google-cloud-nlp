@@ -5,6 +5,7 @@
 - Added supported Python versions: 3.12, 3.13, 3.14
 - Makefile cleanup: release_info.json lines removed
 - Updated grpcio, google-api-python-client and google-cloud-language packages
+- Added setuptools<82.0.0 to requirements
 
 ## [Version 1.2.1](https://github.com/dataiku/dss-plugin-google-cloud-nlp/releases/tag/v1.2.1) - Support release - 2023-04
 
