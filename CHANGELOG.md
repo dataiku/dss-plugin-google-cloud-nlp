@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 1.3.0 - Enhancement release - 2026-12-30
+
+- Added supported Python versions: 3.12, 3.13, 3.14
+- Makefile cleanup: release_info.json lines removed
+
 ## [Version 1.2.1](https://github.com/dataiku/dss-plugin-google-cloud-nlp/releases/tag/v1.2.1) - Support release - 2023-04
 
 - Added support for Python 3.8-3.11
