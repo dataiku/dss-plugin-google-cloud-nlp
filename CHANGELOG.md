@@ -4,7 +4,7 @@
 
 - Added supported Python versions: 3.12, 3.13, 3.14
 - Makefile cleanup: release_info.json lines removed
-- Updated grpcio, google-api-python-client and google-cloud-language packages
+- Updated grpcio, google-api-python-client, google-cloud-language, tqdm and more-itertools packages
 - Added setuptools<82.0.0 to requirements
 - Updated tags
 
